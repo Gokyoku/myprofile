@@ -147,10 +147,6 @@ export function App() {
                 <a href={`mailto:${links.email}`}>{links.email}</a>
                 <CopyButton value={links.email} label={t.copy} done={t.copied} />
               </span>
-              <span>
-                <a href={`tel:${links.phoneRaw}`}>{links.phone}</a>
-                <CopyButton value={links.phoneRaw} label={t.copy} done={t.copied} />
-              </span>
             </div>
             <div className="socials">
               <a href={links.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -194,12 +190,6 @@ export function App() {
                 </li>
               ))}
             </ol>
-            <a className="more" href={asset(t.resumeHref)} target="_blank" rel="noopener noreferrer">
-              <span>{t.resume}</span>
-              <span className="arrow" aria-hidden="true">
-                →
-              </span>
-            </a>
           </section>
 
           <section id="projects" aria-label={t.nav.projects}>

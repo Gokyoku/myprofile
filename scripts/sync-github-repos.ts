@@ -45,7 +45,7 @@ interface PresentationMetadata {
   banner: string;
 }
 
-const owners = ['baonguyen3568'];
+const owners = ['Gokyoku'];
 const outputPath = resolve('public/data/github-repos.json');
 const overridesPath = resolve('src/content/projects.overrides.json');
 

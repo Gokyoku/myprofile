@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-04T12:50:19.968Z",
+  "generatedAt": "2026-12-04T08:40:19.775Z",
   "owners": [
-    "baonguyen3568"
+    "Gokyoku"
   ],
   "projects": [
     {
       "id": "1234573370",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "frontend-test",
-      "fullName": "baonguyen3568/frontend-test",
+      "fullName": "Gokyoku/frontend-test",
       "title": "AI Hub Provider Control Plane",
       "description": "A local AI operations dashboard for installing, running, monitoring, and cleaning up model providers.",
-      "url": "https://github.com/baonguyen3568/frontend-test",
+      "url": "https://github.com/Gokyoku/frontend-test",
       "language": "CSS",
       "topics": [],
       "stars": 0,
@@ -29,16 +29,16 @@
         "CSS"
       ],
       "banner": "ai",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/frontend-test/main/banner.jpg"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/frontend-test/main/banner.jpg"
     },
     {
       "id": "1246416702",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "sts-translate-realtime-web",
-      "fullName": "baonguyen3568/sts-translate-realtime-web",
+      "fullName": "Gokyoku/sts-translate-realtime-web",
       "title": "STS Translate Realtime Web",
       "description": "A two-person EN/VI speech translation room with WebSocket routing and local ASR-to-TTS processing.",
-      "url": "https://github.com/baonguyen3568/sts-translate-realtime-web",
+      "url": "https://github.com/Gokyoku/sts-translate-realtime-web",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -56,16 +56,16 @@
         "Python"
       ],
       "banner": "web",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/sts-translate-realtime-web/main/tests/release-demo-evidence-2026-05-23/video/sts-room-demo.gif"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/sts-translate-realtime-web/main/tests/release-demo-evidence-2026-05-23/video/sts-room-demo.gif"
     },
     {
       "id": "1237224799",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "ambrouse-spam_audio_video_v2",
-      "fullName": "baonguyen3568/ambrouse-spam_audio_video_v2",
+      "fullName": "Gokyoku/ambrouse-spam_audio_video_v2",
       "title": "Ambrouse AI Story Studio",
       "description": "A local production pipeline from chapter URLs to rewritten text, TTS audio, and GPU-rendered video.",
-      "url": "https://github.com/baonguyen3568/ambrouse-spam_audio_video_v2",
+      "url": "https://github.com/Gokyoku/ambrouse-spam_audio_video_v2",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -87,12 +87,12 @@
     },
     {
       "id": "1138792982",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "mulltiagent-chatbot-local",
-      "fullName": "baonguyen3568/mulltiagent-chatbot-local",
+      "fullName": "Gokyoku/mulltiagent-chatbot-local",
       "title": "Local Multi-Agent RAG System",
       "description": "A local document-generation and retrieval system built around Qwen, Marker PDF parsing, embeddings, and reranking.",
-      "url": "https://github.com/baonguyen3568/mulltiagent-chatbot-local",
+      "url": "https://github.com/Gokyoku/mulltiagent-chatbot-local",
       "language": "Python",
       "topics": [],
       "stars": 1,
@@ -113,12 +113,12 @@
     },
     {
       "id": "960741359",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "CF_based_encode_tranformer_de_xuat_san_pham",
-      "fullName": "baonguyen3568/CF_based_encode_tranformer_de_xuat_san_pham",
+      "fullName": "Gokyoku/CF_based_encode_tranformer_de_xuat_san_pham",
       "title": "Transformer Product Recommendation",
       "description": "A product recommendation system combining collaborative filtering, user/product features, and Transformer encoding.",
-      "url": "https://github.com/baonguyen3568/CF_based_encode_tranformer_de_xuat_san_pham",
+      "url": "https://github.com/Gokyoku/CF_based_encode_tranformer_de_xuat_san_pham",
       "language": "Jupyter Notebook",
       "topics": [],
       "stars": 0,
@@ -136,16 +136,16 @@
         "Jupyter Notebook"
       ],
       "banner": "operations",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/CF_based_encode_tranformer_de_xuat_san_pham/main/assets_readme/ChatGPT%20Image%20May%2011,%202025,%2012_59_35%20AM.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/CF_based_encode_tranformer_de_xuat_san_pham/main/assets_readme/ChatGPT%20Image%20May%2011,%202025,%2012_59_35%20AM.png"
     },
     {
       "id": "1230669993",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "Multi-Agent-Intelligent-WarehousePublic-nvidia",
-      "fullName": "baonguyen3568/Multi-Agent-Intelligent-WarehousePublic-nvidia",
+      "fullName": "Gokyoku/Multi-Agent-Intelligent-WarehousePublic-nvidia",
       "title": "Multi Agent Intelligent WarehousePublic Nvidia",
       "description": "Multi Agent Intelligent WarehousePublic Nvidia focuses on agent or AI workflow implementation, useful for reviewing orchestration, model integration and application boundaries.",
-      "url": "https://github.com/baonguyen3568/Multi-Agent-Intelligent-WarehousePublic-nvidia",
+      "url": "https://github.com/Gokyoku/Multi-Agent-Intelligent-WarehousePublic-nvidia",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -154,7 +154,7 @@
       "isArchived": false,
       "isFeatured": false,
       "updatedAt": "2026-08-14T01:44:28Z",
-      "pushedAt": "2026-11-02T09:19:48Z",
+      "pushedAt": "2026-11-09T09:19:10Z",
       "category": "Applied AI system",
       "keywords": [
         "AI",
@@ -162,16 +162,43 @@
         "Python"
       ],
       "banner": "ai",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/Multi-Agent-Intelligent-WarehousePublic-nvidia/main/media-repo/banner.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/Multi-Agent-Intelligent-WarehousePublic-nvidia/main/media-repo/banner.png"
+    },
+    {
+      "id": "1038471832",
+      "owner": "Gokyoku",
+      "name": "myprofile",
+      "fullName": "Gokyoku/myprofile",
+      "title": "Myprofile",
+      "description": "Myprofile is a TypeScript web interface repository, useful for reading UI structure, client routing and deployment practice.",
+      "url": "https://github.com/Gokyoku/myprofile",
+      "homepage": "https://baonguyen3568.github.io/myprofile/",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1,
+      "forks": 0,
+      "isFork": false,
+      "isArchived": false,
+      "isFeatured": false,
+      "updatedAt": "2026-11-05T01:08:48Z",
+      "pushedAt": "2026-11-05T01:08:43Z",
+      "category": "Computer vision study",
+      "keywords": [
+        "vision",
+        "inference",
+        "TypeScript"
+      ],
+      "banner": "vision",
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/myprofile/main/banner.jpg"
     },
     {
       "id": "1416681940",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "training-line",
-      "fullName": "baonguyen3568/training-line",
+      "fullName": "Gokyoku/training-line",
       "title": "Training Line",
       "description": "Training Line focuses on agent or AI workflow implementation, useful for reviewing orchestration, model integration and application boundaries.",
-      "url": "https://github.com/baonguyen3568/training-line",
+      "url": "https://github.com/Gokyoku/training-line",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -189,40 +216,13 @@
       "banner": "ai"
     },
     {
-      "id": "1038471832",
-      "owner": "baonguyen3568",
-      "name": "myprofile",
-      "fullName": "baonguyen3568/myprofile",
-      "title": "Myprofile",
-      "description": "Myprofile is a CSS web interface repository, useful for reading UI structure, client routing and deployment practice.",
-      "url": "https://github.com/baonguyen3568/myprofile",
-      "homepage": "https://baonguyen3568.github.io/myprofile/",
-      "language": "CSS",
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "isFork": false,
-      "isArchived": false,
-      "isFeatured": false,
-      "updatedAt": "2026-10-09T03:18:16Z",
-      "pushedAt": "2026-10-09T03:18:13Z",
-      "category": "Computer vision study",
-      "keywords": [
-        "vision",
-        "inference",
-        "CSS"
-      ],
-      "banner": "vision",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/myprofile/main/banner.jpg"
-    },
-    {
       "id": "1314435433",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "baolnq-ai",
-      "fullName": "baonguyen3568/baolnq-ai",
+      "fullName": "Gokyoku/baolnq-ai",
       "title": "Baolnq Ai",
       "description": "Baolnq Ai focuses on agent or AI workflow implementation, useful for reviewing orchestration, model integration and application boundaries.",
-      "url": "https://github.com/baonguyen3568/baolnq-ai",
+      "url": "https://github.com/Gokyoku/baolnq-ai",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -238,16 +238,16 @@
         "system"
       ],
       "banner": "ai",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/baolnq-ai/main/assets/hero.svg"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/baolnq-ai/main/assets/hero.svg"
     },
     {
       "id": "1314386024",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "ambrouse",
-      "fullName": "baonguyen3568/ambrouse",
+      "fullName": "Gokyoku/ambrouse",
       "title": "Ambrouse",
       "description": "Ambrouse is a software repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/ambrouse",
+      "url": "https://github.com/Gokyoku/ambrouse",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -260,19 +260,19 @@
       "keywords": [
         "source",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/ambrouse/main/assets/hero.svg"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/ambrouse/main/assets/hero.svg"
     },
     {
       "id": "1308269096",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "chill-web",
-      "fullName": "baonguyen3568/chill-web",
+      "fullName": "Gokyoku/chill-web",
       "title": "Chill Web",
       "description": "Chill Web is a web interface repository, useful for reading UI structure, client routing and deployment practice.",
-      "url": "https://github.com/baonguyen3568/chill-web",
+      "url": "https://github.com/Gokyoku/chill-web",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -291,12 +291,12 @@
     },
     {
       "id": "1307382542",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "upload-pipeline",
-      "fullName": "baonguyen3568/upload-pipeline",
+      "fullName": "Gokyoku/upload-pipeline",
       "title": "Upload Pipeline",
       "description": "Upload Pipeline is a Python repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/upload-pipeline",
+      "url": "https://github.com/Gokyoku/upload-pipeline",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -310,18 +310,18 @@
       "keywords": [
         "Python",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record"
     },
     {
       "id": "1287828444",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "nvidia-nemotron-3-super-120b-a12b-nvfp4-in-spark-for-agent",
-      "fullName": "baonguyen3568/nvidia-nemotron-3-super-120b-a12b-nvfp4-in-spark-for-agent",
+      "fullName": "Gokyoku/nvidia-nemotron-3-super-120b-a12b-nvfp4-in-spark-for-agent",
       "title": "Nvidia Nemotron 3 Super 120b A12b Nvfp4 In Spark For Agent",
       "description": "benmark + nối thử claudecode xem không không",
-      "url": "https://github.com/baonguyen3568/nvidia-nemotron-3-super-120b-a12b-nvfp4-in-spark-for-agent",
+      "url": "https://github.com/Gokyoku/nvidia-nemotron-3-super-120b-a12b-nvfp4-in-spark-for-agent",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -340,12 +340,12 @@
     },
     {
       "id": "1286676791",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "mcp-ntc-road-map-codex-agent",
-      "fullName": "baonguyen3568/mcp-ntc-road-map-codex-agent",
+      "fullName": "Gokyoku/mcp-ntc-road-map-codex-agent",
       "title": "Mcp Ntc Road Map Codex Agent",
       "description": "Mcp Ntc Road Map Codex Agent focuses on agent or AI workflow implementation, useful for reviewing orchestration, model integration and application boundaries.",
-      "url": "https://github.com/baonguyen3568/mcp-ntc-road-map-codex-agent",
+      "url": "https://github.com/Gokyoku/mcp-ntc-road-map-codex-agent",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -365,12 +365,12 @@
     },
     {
       "id": "1269734395",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "agent-rag-business",
-      "fullName": "baonguyen3568/agent-rag-business",
+      "fullName": "Gokyoku/agent-rag-business",
       "title": "Agent Rag Business",
       "description": "Tập trung vào kiến trúc IDP thay vì llm, khác với các kiến trúc rag thông thường project sẽ tập trung tối đa ở pipeline cho upload và tra cứu ra tài liệu llm chỉ đóng vai trò đều phối hỗ trợ tra cứu không tôi sưu nhiều ở câu trả lời",
-      "url": "https://github.com/baonguyen3568/agent-rag-business",
+      "url": "https://github.com/Gokyoku/agent-rag-business",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -389,12 +389,12 @@
     },
     {
       "id": "1263492931",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "nemoclaw-hermes-spark",
-      "fullName": "baonguyen3568/nemoclaw-hermes-spark",
+      "fullName": "Gokyoku/nemoclaw-hermes-spark",
       "title": "Nemoclaw Hermes Spark",
       "description": "Cấu hình sẵn các thông số cơ bản của nemoclaw, hermess, có 2 config sănx dùng api nvidia và api custom format openAI, có ánh xạ các file config ra ngoài dễ dàng tùy chinh cáu hình nemoclaw hay hermess",
-      "url": "https://github.com/baonguyen3568/nemoclaw-hermes-spark",
+      "url": "https://github.com/Gokyoku/nemoclaw-hermes-spark",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -413,12 +413,12 @@
     },
     {
       "id": "1263492571",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "nvidia-nemoclaw-hermes-spark",
-      "fullName": "baonguyen3568/nvidia-nemoclaw-hermes-spark",
+      "fullName": "Gokyoku/nvidia-nemoclaw-hermes-spark",
       "title": "Nvidia Nemoclaw Hermes Spark",
       "description": "Cấu hình sẵn các thông số cơ bản của nemoclaw, hermess, có 2 config sănx dùng api nvidia và api custom format openAI, có ánh xạ các file config ra ngoài dễ dàng tùy chinh cáu hình nemoclaw hay hermess",
-      "url": "https://github.com/baonguyen3568/nvidia-nemoclaw-hermes-spark",
+      "url": "https://github.com/Gokyoku/nvidia-nemoclaw-hermes-spark",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -437,12 +437,12 @@
     },
     {
       "id": "1259077314",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "wiki-rag-server-maxping-pipeline",
-      "fullName": "baonguyen3568/wiki-rag-server-maxping-pipeline",
+      "fullName": "Gokyoku/wiki-rag-server-maxping-pipeline",
       "title": "Wiki Rag Server Maxping Pipeline",
       "description": "Một server cho rag ai cực chuẩn dùng docling + model con nhỏ + embeding + rerank, tìm kiếm diện rộng, so sánh, mô tả, tóm tắt, đối chứng, chỉ pdf, không phụ thuộc ngàng nghê tập trung 100% vào pipeline chuẩn chỉ nhất để hỗ trợ mọi lình vực, tập trung váo pipeline.",
-      "url": "https://github.com/baonguyen3568/wiki-rag-server-maxping-pipeline",
+      "url": "https://github.com/Gokyoku/wiki-rag-server-maxping-pipeline",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -462,12 +462,12 @@
     },
     {
       "id": "1234711458",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "skill-agent-coding",
-      "fullName": "baonguyen3568/skill-agent-coding",
+      "fullName": "Gokyoku/skill-agent-coding",
       "title": "Skill Agent Coding",
       "description": "Skill Agent Coding focuses on agent or AI workflow implementation, useful for reviewing orchestration, model integration and application boundaries.",
-      "url": "https://github.com/baonguyen3568/skill-agent-coding",
+      "url": "https://github.com/Gokyoku/skill-agent-coding",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -483,16 +483,16 @@
         "system"
       ],
       "banner": "ai",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/skill-agent-coding/main/banner.jpg"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/skill-agent-coding/main/banner.jpg"
     },
     {
       "id": "1228647088",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "Agentic-Commerce-blueprint-provider-",
-      "fullName": "baonguyen3568/Agentic-Commerce-blueprint-provider-",
+      "fullName": "Gokyoku/Agentic-Commerce-blueprint-provider-",
       "title": "Agentic Commerce Blueprint Provider",
       "description": "Agentic-Commerce-blueprint-provider ",
-      "url": "https://github.com/baonguyen3568/Agentic-Commerce-blueprint-provider-",
+      "url": "https://github.com/Gokyoku/Agentic-Commerce-blueprint-provider-",
       "language": "TypeScript",
       "topics": [],
       "stars": 0,
@@ -509,16 +509,16 @@
         "TypeScript"
       ],
       "banner": "ai",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/Agentic-Commerce-blueprint-provider-/main/docs/images/hero.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/Agentic-Commerce-blueprint-provider-/main/docs/images/hero.png"
     },
     {
       "id": "1242990126",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "task-manager",
-      "fullName": "baonguyen3568/task-manager",
+      "fullName": "Gokyoku/task-manager",
       "title": "Task Manager",
       "description": "Task Manager is a software repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/task-manager",
+      "url": "https://github.com/Gokyoku/task-manager",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -531,18 +531,18 @@
       "keywords": [
         "source",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record"
     },
     {
       "id": "1110522414",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "note-online-frontend",
-      "fullName": "baonguyen3568/note-online-frontend",
+      "fullName": "Gokyoku/note-online-frontend",
       "title": "Note Online Frontend",
       "description": "Note Online Frontend is a JavaScript web interface repository, useful for reading UI structure, client routing and deployment practice.",
-      "url": "https://github.com/baonguyen3568/note-online-frontend",
+      "url": "https://github.com/Gokyoku/note-online-frontend",
       "homepage": "https://baonguyen3568.github.io/note-online-frontend/",
       "language": "JavaScript",
       "topics": [],
@@ -560,16 +560,16 @@
         "JavaScript"
       ],
       "banner": "vision",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/note-online-frontend/main/public/background.gif"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/note-online-frontend/main/public/background.gif"
     },
     {
       "id": "1232667200",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "toll-brouser-gpt-gemini",
-      "fullName": "baonguyen3568/toll-brouser-gpt-gemini",
+      "fullName": "Gokyoku/toll-brouser-gpt-gemini",
       "title": "Toll Brouser Gpt Gemini",
       "description": "Toll Brouser Gpt Gemini is a Python repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/toll-brouser-gpt-gemini",
+      "url": "https://github.com/Gokyoku/toll-brouser-gpt-gemini",
       "language": "Python",
       "topics": [],
       "stars": 1,
@@ -586,16 +586,16 @@
         "Python"
       ],
       "banner": "automation",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/toll-brouser-gpt-gemini/main/static/browser-use.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/toll-brouser-gpt-gemini/main/static/browser-use.png"
     },
     {
       "id": "1178500301",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "images",
-      "fullName": "baonguyen3568/images",
+      "fullName": "Gokyoku/images",
       "title": "Images",
       "description": "Images is a software repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/images",
+      "url": "https://github.com/Gokyoku/images",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -608,19 +608,19 @@
       "keywords": [
         "source",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/images/main/snowflake.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/images/main/snowflake.png"
     },
     {
       "id": "1218727494",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "img",
-      "fullName": "baonguyen3568/img",
+      "fullName": "Gokyoku/img",
       "title": "Img",
       "description": "Img is a software repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/img",
+      "url": "https://github.com/Gokyoku/img",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -633,19 +633,19 @@
       "keywords": [
         "source",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/img/main/ChatGPT%20Image%20Apr%2023%2C%202026%2C%2001_52_34%20PM.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/img/main/ChatGPT%20Image%20Apr%2023%2C%202026%2C%2001_52_34%20PM.png"
     },
     {
       "id": "1108994960",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "note-online-backend",
-      "fullName": "baonguyen3568/note-online-backend",
+      "fullName": "Gokyoku/note-online-backend",
       "title": "Note Online Backend",
       "description": "Note Online Backend is a JavaScript service repository, useful for reviewing API boundaries, persistence flow and deployment ownership.",
-      "url": "https://github.com/baonguyen3568/note-online-backend",
+      "url": "https://github.com/Gokyoku/note-online-backend",
       "homepage": "https://note-online-backend.vercel.app",
       "language": "JavaScript",
       "topics": [],
@@ -666,12 +666,12 @@
     },
     {
       "id": "1087067459",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "game-small-1",
-      "fullName": "baonguyen3568/game-small-1",
+      "fullName": "Gokyoku/game-small-1",
       "title": "Game Small 1",
       "description": "Game Small 1 is a C# repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/game-small-1",
+      "url": "https://github.com/Gokyoku/game-small-1",
       "language": "C#",
       "topics": [],
       "stars": 0,
@@ -685,18 +685,18 @@
       "keywords": [
         "C#",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record"
     },
     {
       "id": "910519180",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "WebQuanLyChungCu",
-      "fullName": "baonguyen3568/WebQuanLyChungCu",
+      "fullName": "Gokyoku/WebQuanLyChungCu",
       "title": "WebQuanLyChungCu",
       "description": "WebQuanLyChungCu is a TSQL web interface repository, useful for reading UI structure, client routing and deployment practice.",
-      "url": "https://github.com/baonguyen3568/WebQuanLyChungCu",
+      "url": "https://github.com/Gokyoku/WebQuanLyChungCu",
       "language": "TSQL",
       "topics": [],
       "stars": 0,
@@ -713,16 +713,16 @@
         "TSQL"
       ],
       "banner": "vision",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/WebQuanLyChungCu/main/assetc_readme/mau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/WebQuanLyChungCu/main/assetc_readme/mau.png"
     },
     {
       "id": "1069647299",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "auto-aseprite-build",
-      "fullName": "baonguyen3568/auto-aseprite-build",
+      "fullName": "Gokyoku/auto-aseprite-build",
       "title": "Auto Aseprite Build",
       "description": "Auto Aseprite Build is a Python repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/auto-aseprite-build",
+      "url": "https://github.com/Gokyoku/auto-aseprite-build",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -743,12 +743,12 @@
     },
     {
       "id": "1033115279",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "web_phat_nhac_ai",
-      "fullName": "baonguyen3568/web_phat_nhac_ai",
+      "fullName": "Gokyoku/web_phat_nhac_ai",
       "title": "Web Phat Nhac Ai",
       "description": "wen phat nhac dieu khien bang cu chi tay",
-      "url": "https://github.com/baonguyen3568/web_phat_nhac_ai",
+      "url": "https://github.com/Gokyoku/web_phat_nhac_ai",
       "language": "SCSS",
       "topics": [],
       "stars": 0,
@@ -765,16 +765,16 @@
         "SCSS"
       ],
       "banner": "ai",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/web_phat_nhac_ai/main/readme_assets/mau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/web_phat_nhac_ai/main/readme_assets/mau.png"
     },
     {
       "id": "961662912",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "config-cloud-server-fashion-web",
-      "fullName": "baonguyen3568/config-cloud-server-fashion-web",
+      "fullName": "Gokyoku/config-cloud-server-fashion-web",
       "title": "Config Cloud Server Fashion Web",
       "description": "Config Cloud Server Fashion Web is a web interface repository, useful for reading UI structure, client routing and deployment practice.",
-      "url": "https://github.com/baonguyen3568/config-cloud-server-fashion-web",
+      "url": "https://github.com/Gokyoku/config-cloud-server-fashion-web",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -793,12 +793,12 @@
     },
     {
       "id": "953938931",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "CF_based_encode_tranformer_de_xuat_phim",
-      "fullName": "baonguyen3568/CF_based_encode_tranformer_de_xuat_phim",
+      "fullName": "Gokyoku/CF_based_encode_tranformer_de_xuat_phim",
       "title": "CF Based Encode Tranformer De Xuat Phim",
       "description": "CF Based Encode Tranformer De Xuat Phim is a machine-learning study record, useful for tracing data preparation, modelling choices and experiment output.",
-      "url": "https://github.com/baonguyen3568/CF_based_encode_tranformer_de_xuat_phim",
+      "url": "https://github.com/Gokyoku/CF_based_encode_tranformer_de_xuat_phim",
       "language": "Jupyter Notebook",
       "topics": [],
       "stars": 0,
@@ -815,16 +815,16 @@
         "Jupyter Notebook"
       ],
       "banner": "web",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/CF_based_encode_tranformer_de_xuat_phim/main/readme_assets/mau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/CF_based_encode_tranformer_de_xuat_phim/main/readme_assets/mau.png"
     },
     {
       "id": "951446802",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "te_nga_dot_quy_yolov8_v2",
-      "fullName": "baonguyen3568/te_nga_dot_quy_yolov8_v2",
+      "fullName": "Gokyoku/te_nga_dot_quy_yolov8_v2",
       "title": "Te Nga Dot Quy Yolov8 V2",
       "description": "Te Nga Dot Quy Yolov8 V2 records applied computer-vision work, with value in model usage, inference flow and scenario-specific detection logic.",
-      "url": "https://github.com/baonguyen3568/te_nga_dot_quy_yolov8_v2",
+      "url": "https://github.com/Gokyoku/te_nga_dot_quy_yolov8_v2",
       "language": "Jupyter Notebook",
       "topics": [],
       "stars": 0,
@@ -841,16 +841,16 @@
         "Jupyter Notebook"
       ],
       "banner": "vision",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/te_nga_dot_quy_yolov8_v2/main/assets_readme/titlewebp.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/te_nga_dot_quy_yolov8_v2/main/assets_readme/titlewebp.png"
     },
     {
       "id": "957598808",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "du_doan_cam_xuc_based_tranformer",
-      "fullName": "baonguyen3568/du_doan_cam_xuc_based_tranformer",
+      "fullName": "Gokyoku/du_doan_cam_xuc_based_tranformer",
       "title": "Du Doan Cam Xuc Based Tranformer",
       "description": "Du Doan Cam Xuc Based Tranformer is a machine-learning study record, useful for tracing data preparation, modelling choices and experiment output.",
-      "url": "https://github.com/baonguyen3568/du_doan_cam_xuc_based_tranformer",
+      "url": "https://github.com/Gokyoku/du_doan_cam_xuc_based_tranformer",
       "language": "Jupyter Notebook",
       "topics": [],
       "stars": 0,
@@ -867,16 +867,16 @@
         "Jupyter Notebook"
       ],
       "banner": "web",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/du_doan_cam_xuc_based_tranformer/main/ketqua/mau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/du_doan_cam_xuc_based_tranformer/main/ketqua/mau.png"
     },
     {
       "id": "949055013",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "config_microservice_test_v1",
-      "fullName": "baonguyen3568/config_microservice_test_v1",
+      "fullName": "Gokyoku/config_microservice_test_v1",
       "title": "Config Microservice Test V1",
       "description": "Config Microservice Test V1 is a service repository, useful for reviewing API boundaries, persistence flow and deployment ownership.",
-      "url": "https://github.com/baonguyen3568/config_microservice_test_v1",
+      "url": "https://github.com/Gokyoku/config_microservice_test_v1",
       "topics": [],
       "stars": 0,
       "forks": 0,
@@ -895,12 +895,12 @@
     },
     {
       "id": "911116604",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "nhan_dien_te_nga_yolo_v8",
-      "fullName": "baonguyen3568/nhan_dien_te_nga_yolo_v8",
+      "fullName": "Gokyoku/nhan_dien_te_nga_yolo_v8",
       "title": "Nhan Dien Te Nga Yolo V8",
       "description": "Nhan Dien Te Nga Yolo V8 records applied computer-vision work, with value in model usage, inference flow and scenario-specific detection logic.",
-      "url": "https://github.com/baonguyen3568/nhan_dien_te_nga_yolo_v8",
+      "url": "https://github.com/Gokyoku/nhan_dien_te_nga_yolo_v8",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -917,16 +917,16 @@
         "Python"
       ],
       "banner": "vision",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/nhan_dien_te_nga_yolo_v8/main/assets_readme/mau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/nhan_dien_te_nga_yolo_v8/main/assets_readme/mau.png"
     },
     {
       "id": "910512812",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "NhanDienThuNgu_objectDetection",
-      "fullName": "baonguyen3568/NhanDienThuNgu_objectDetection",
+      "fullName": "Gokyoku/NhanDienThuNgu_objectDetection",
       "title": "NhanDienThuNgu ObjectDetection",
       "description": "NhanDienThuNgu (object detection)",
-      "url": "https://github.com/baonguyen3568/NhanDienThuNgu_objectDetection",
+      "url": "https://github.com/Gokyoku/NhanDienThuNgu_objectDetection",
       "language": "Python",
       "topics": [],
       "stars": 0,
@@ -943,16 +943,16 @@
         "Python"
       ],
       "banner": "vision",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/NhanDienThuNgu_objectDetection/main/assets_readme/mau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/NhanDienThuNgu_objectDetection/main/assets_readme/mau.png"
     },
     {
       "id": "899524387",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "chatAppFlutter_1",
-      "fullName": "baonguyen3568/chatAppFlutter_1",
+      "fullName": "Gokyoku/chatAppFlutter_1",
       "title": "ChatAppFlutter 1",
       "description": "ChatAppFlutter 1 is a Dart repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/chatAppFlutter_1",
+      "url": "https://github.com/Gokyoku/chatAppFlutter_1",
       "language": "Dart",
       "topics": [],
       "stars": 1,
@@ -966,19 +966,19 @@
       "keywords": [
         "Dart",
         "public repo",
-        "baonguyen3568"
+        "Gokyoku"
       ],
       "banner": "record",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/chatAppFlutter_1/main/assetsReadme/anhmau.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/chatAppFlutter_1/main/assetsReadme/anhmau.png"
     },
     {
       "id": "889354134",
-      "owner": "baonguyen3568",
+      "owner": "Gokyoku",
       "name": "phanmenquanlysan",
-      "fullName": "baonguyen3568/phanmenquanlysan",
+      "fullName": "Gokyoku/phanmenquanlysan",
       "title": "Phanmenquanlysan",
       "description": "Phanmenquanlysan is a Dart repository kept for implementation reference, code structure and deployment history.",
-      "url": "https://github.com/baonguyen3568/phanmenquanlysan",
+      "url": "https://github.com/Gokyoku/phanmenquanlysan",
       "language": "Dart",
       "topics": [],
       "stars": 0,
@@ -995,7 +995,7 @@
         "Dart"
       ],
       "banner": "operations",
-      "bannerImage": "https://raw.githubusercontent.com/baonguyen3568/phanmenquanlysan/main/style/snowflake-14-xxl.png"
+      "bannerImage": "https://raw.githubusercontent.com/Gokyoku/phanmenquanlysan/main/style/snowflake-14-xxl.png"
     }
   ]
 }

@@ -34,8 +34,6 @@ export interface Copy {
   copy: string;
   copied: string;
   theme: string;
-  resume: string;
-  resumeHref: string;
   archive: string;
   about: string[];
   experience: Entry[];
@@ -46,10 +44,8 @@ export interface Copy {
 
 export const links = {
   email: 'ngbao3558@gmail.com',
-  phone: '+84 326 032 296',
-  phoneRaw: '+84326032296',
-  github: 'https://github.com/baonguyen3568',
-  repos: 'https://github.com/baonguyen3568?tab=repositories',
+  github: 'https://github.com/Gokyoku',
+  repos: 'https://github.com/Gokyoku?tab=repositories',
   ntcsale: 'https://saleai.ntc.ai.vn',
   vision: 'https://vision.ntc.ai.vn',
   ragChat: 'https://chat.ntc.ai.vn',
@@ -64,8 +60,6 @@ const en: Copy = {
   copy: 'copy',
   copied: 'copied',
   theme: 'Switch theme',
-  resume: 'View full résumé',
-  resumeHref: 'assets/cv/Nguyen_Le_Quoc_Bao_AI_Engineer_2026.pdf',
   archive: 'View all repositories on GitHub',
   about: [
     "Hi, I'm Bảo. I'm an AI engineer in Ho Chi Minh City, and I like building things people actually use.",
@@ -168,8 +162,6 @@ const vi: Copy = {
   copy: 'chép',
   copied: 'đã chép',
   theme: 'Đổi giao diện sáng tối',
-  resume: 'Xem CV đầy đủ',
-  resumeHref: 'assets/cv/Nguyen_Le_Quoc_Bao_Ky_su_AI_2026.pdf',
   archive: 'Xem toàn bộ repo trên GitHub',
   about: [
     'Chào bạn, tôi là Bảo, kỹ sư AI ở TP.HCM. Tôi thích làm ra những sản phẩm có người dùng thật.',

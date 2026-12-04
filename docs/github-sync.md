@@ -6,7 +6,7 @@ Updated: 2026-05-17
 
 The portfolio project page is generated from public repositories owned by:
 
-- `baonguyen3568` (GitHub organization; private repositories are excluded)
+- `Gokyoku` (GitHub organization; private repositories are excluded)
 
 ## Flow
 
