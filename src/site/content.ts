@@ -63,24 +63,24 @@ const en: Copy = {
   archive: 'View all repositories on GitHub',
   about: [
     "Hi, I'm Bảo. I'm an AI engineer in Ho Chi Minh City, and I like building things people actually use.",
-    "Currently, I'm an AI engineer and product manager at **NTC**, where I lead the backend for **NTCsale**, an AI sales assistant we're piloting with one of our affiliate companies. Before that, I built **NTC VisionID**, a face-recognition attendance system that about 60 people have used to check in every day since April.",
+    "Currently, I'm an AI engineer and product manager at **NTC**, where I'm the top contributor and release owner on **NTCsale**, an AI sales assistant that runs on our own self-hosted model. Before that, I built **NTC VisionID**, a face-recognition attendance system that about 60 people use to check in every day. I've since handed it to another team and advise them.",
     'A lot of my work sits close to the hardware. I set up our NVIDIA servers, serve the models myself, and take what we build to customer demos and events like AI Day 2026.'
   ],
   experience: [
     {
       when: 'Aug 2026 — Now',
-      title: 'Backend Lead',
+      title: 'Top Contributor & Release Owner',
       org: 'NTCsale',
       href: links.ntcsale,
-      desc: 'Lead the backend for a multi-tenant AI sales platform and handle every production release. Built sign-in, the core backend and AI website generation. Shipped 14 releases in 3 weeks.',
+      desc: 'Team project: a multi-tenant AI sales platform. I own the releases (v0.0.1 to v0.0.52, 14 feature releases in 3 weeks), built the AI website builder, and review and merge the team\'s pull requests.',
       tags: ['FastAPI', 'PostgreSQL', 'Redis', 'vLLM', 'Next.js']
     },
     {
-      when: 'Apr 2026 — Now',
-      title: 'Sole Engineer',
+      when: 'Apr 2026 — Nov 2026',
+      title: 'Builder, now Advisor',
       org: 'NTC VisionID',
       href: links.vision,
-      desc: 'Designed and built the whole system on my own, from the camera pipeline to HR features like shifts, leave, overtime and payroll export. In production since April 2026.',
+      desc: 'Designed and built the whole system on my own, from the camera pipeline to HR features like shifts, leave, overtime and payroll export. In production since April 2026; handed over to another team in November.',
       tags: ['GStreamer', 'InsightFace', 'Qdrant', 'Vue 3']
     },
     {
@@ -102,9 +102,9 @@ const en: Copy = {
     {
       title: 'NTCsale',
       href: links.ntcsale,
-      tile: ['686', 'PRs merged in ~4 weeks'],
-      desc: 'AI sales assistant and storefront builder for multiple businesses. It runs on one tool-calling loop over a self-hosted 27B model. Our team built it alongside 12 coding agents.',
-      metrics: ['14 releases in 3 weeks', '844 issues closed'],
+      tile: ['112', 'pull requests I reviewed and merged'],
+      desc: 'AI sales assistant and storefront builder for multiple businesses. It runs on one tool-calling loop over a self-hosted 27B model and serves 15 active shops.',
+      metrics: ['14 feature releases in 3 weeks', 'v0.0.1 → v0.0.52'],
       tags: ['FastAPI', 'Tool calling', 'MCP', 'Redis']
     },
     {
@@ -165,21 +165,21 @@ const vi: Copy = {
   archive: 'Xem toàn bộ repo trên GitHub',
   about: [
     'Chào bạn, tôi là Bảo, kỹ sư AI ở TP.HCM. Tôi thích làm ra những sản phẩm có người dùng thật.',
-    'Hiện tôi là kỹ sư AI kiêm product manager ở **NTC**. Tôi lead backend cho **NTCsale**, trợ lý bán hàng AI đang chạy thử ở một công ty thành viên. Trước đó tôi tự làm **NTC VisionID**, hệ thống chấm công bằng khuôn mặt. Từ tháng 4 đến giờ, mỗi ngày có khoảng 60 người chấm công bằng nó.',
+    'Hiện tôi là kỹ sư AI kiêm product manager ở **NTC**. Tôi là người đóng góp nhiều nhất và phụ trách phát hành của **NTCsale**, trợ lý bán hàng AI chạy trên model tự host. Trước đó tôi tự làm **NTC VisionID**, hệ thống chấm công bằng khuôn mặt mà khoảng 60 người dùng mỗi ngày. Giờ hệ thống đã bàn giao cho nhóm khác và tôi làm cố vấn.',
     'Phần lớn công việc của tôi gắn với phần cứng. Tôi tự dựng server NVIDIA, tự chạy model, rồi mang sản phẩm đi demo cho khách và tại các sự kiện như AI Day 2026.'
   ],
   experience: [
     {
       ...en.experience[0],
       when: '08/2026 — Nay',
-      title: 'Lead Backend',
-      desc: 'Lead backend cho nền tảng bán hàng AI dùng chung cho nhiều doanh nghiệp, tự release mọi phiên bản production. Làm phần đăng nhập, backend lõi và tính năng AI tạo website. Ra 14 bản trong 3 tuần.'
+      title: 'Đóng góp chính & phụ trách phát hành',
+      desc: 'Dự án nhóm: nền tảng bán hàng AI cho nhiều doanh nghiệp. Tôi phụ trách phát hành (v0.0.1 lên v0.0.52, 14 bản tính năng trong 3 tuần), làm module AI tạo website, duyệt và merge pull request của team.'
     },
     {
       ...en.experience[1],
-      when: '04/2026 — Nay',
-      title: 'Kỹ sư phụ trách chính',
-      desc: 'Một mình thiết kế và làm toàn bộ hệ thống, từ pipeline camera đến phần nhân sự như ca làm, nghỉ phép, tăng ca và xuất bảng lương. Chạy production từ tháng 4/2026.'
+      when: '04/2026 — 11/2026',
+      title: 'Người xây dựng, nay cố vấn',
+      desc: 'Một mình thiết kế và làm toàn bộ hệ thống, từ pipeline camera đến phần nhân sự như ca làm, nghỉ phép, tăng ca và xuất bảng lương. Chạy production từ tháng 4/2026, bàn giao cho nhóm khác vào tháng 11.'
     },
     {
       ...en.experience[2],
@@ -189,7 +189,7 @@ const vi: Copy = {
     },
     {
       ...en.experience[3],
-      title: 'Kỹ sư Trí tuệ nhân tạo',
+      title: 'Kỹ sư, chuyên ngành Trí tuệ nhân tạo',
       org: 'Đại học Nguyễn Tất Thành',
       desc: 'Tốt nghiệp loại Giỏi, GPA 3.32/4.00.'
     }
@@ -197,9 +197,9 @@ const vi: Copy = {
   projects: [
     {
       ...en.projects[0],
-      tile: ['686', 'PR được merge trong ~4 tuần'],
-      desc: 'Trợ lý bán hàng AI và công cụ tạo website bán hàng cho nhiều doanh nghiệp. Chạy bằng một vòng tool-calling trên model 27B tự host. Team làm cùng 12 coding agent.',
-      metrics: ['14 bản trong 3 tuần', '844 issue đã đóng']
+      tile: ['112', 'pull request tôi duyệt và merge'],
+      desc: 'Trợ lý bán hàng AI và công cụ tạo website bán hàng cho nhiều doanh nghiệp. Chạy bằng một vòng tool-calling trên model 27B tự host, phục vụ 15 shop.',
+      metrics: ['14 bản tính năng trong 3 tuần', 'v0.0.1 → v0.0.52']
     },
     {
       ...en.projects[1],
